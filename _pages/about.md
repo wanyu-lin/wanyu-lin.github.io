@@ -23,7 +23,6 @@ Wanyu’s primary research interest is in 1) AI for science. We focus on develop
 
 <p> <strong>Research Team</strong>
 <ul class="square">
-<li>Shuyong Gao (Postdoctor Fellow, Previously Ph.D. and Postdoctor at Fudan University)</li>
 <li>Haowei Hua (Ph.D. Candidate, Previously Master Student at the University of Electronic Science and Technology of China (UESTC))</li>
 <li>Jiangwen Dong (Ph.D. Candidate, Previously Undergraduate at Zhejiang University)</li>
 <li>Zhuoran Li (Ph.D. Candidate, Previously Master at HK PolyU and Undergraduate at University of Washington-Seattle)</li>
