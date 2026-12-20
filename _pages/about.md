@@ -34,7 +34,7 @@ Wanyu’s primary research interest is in 1) AI for science. We focus on develop
 <li>Mingxuan Ouyang (Mphil Candidate, Previously Master at HK PolyU)</li>
 <li>Minfeng Wu (Mphil Candidate, Previously Undergraduate at Xiamen University)</li>
 <li>Zehui Lin (Research Assistant, Previously Undergraduate at the University of Sydney)</li>
-<li>Qianyu Tang (Macau)</li>
+
 
 <br>
 
