@@ -30,11 +30,11 @@ Wanyu’s primary research interest is in 1) AI for science. We focus on develop
 <li>Zeyu An (Ph.D. Candidate, Previously Master at the University of UESTC)</li>
 <li>Shuhao Li (Ph.D. Candidate jointly supervised with EIT, Previously Undergraduate at Lanzhou University)</li>
 <li>Minfeng Wu (Ph.D. Candidate, Previously Undergraduate at Xiamen University)</li>
-<li>Xinyu Yu(Ph.D. Candidate co-supervised with  <a href="https://drdaisyzhaogroup.wixsite.com/dr-daisyzhao">Prof. Daisy Zhao</a>, Previously Master at CUHK)</li>
+<li>Xinyu Yu(Ph.D. Candidate co-supervised with  <a href="https://drdaisyzhaogroup.wixsite.com/dr-daisyzhao">Prof. Daisy Zhao</a>, Previously Master at CUHK and Undergraduate at HK PolyU)</li>
 <li>Pengfei Zheng (Ph.D. Candidate, Previously Master at New York University and Undergraduate at University of California, Santa Barbara)
 <li>Yixiang Chen (Ph.D. Candidate, Previously Undergraduate at HKUST) 
 <li>Mingxuan Ouyang (Mphil Candidate, Previously Master at HK PolyU)</li>
-<li>Zehui Lin (Part-Time Research Assistant, Currently Master Student at HK PolyU)</li>
+<li>Zehui Lin (Part-Time Research Assistant, Currently Master Student at HK PolyU and Undergraduate at University of Sydney)</li>
 <li>Shiqi Bao (Part-Time Research Assistant, Currently working at CMHK)</li>
 
 
