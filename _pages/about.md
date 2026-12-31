@@ -34,8 +34,8 @@ Wanyu’s primary research interest is in 1) AI for science. We focus on develop
 <li>Pengfei Zheng (Ph.D. Candidate, Previously Master at New York University and Undergraduate at University of California, Santa Barbara)
 <li>Yixiang Chen (Ph.D. Candidate, Previously Undergraduate at HKUST) 
 <li>Mingxuan Ouyang (Mphil Candidate, Previously Master at HK PolyU)</li>
-<li>Zehui Lin (Research Assistant, Currently Master Student at HK PolyU)</li>
-<li>Shiqi Bao (Part-time Research Assistant, Currently working at )</li>
+<li>Zehui Lin (Part-Time Research Assistant, Currently Master Student at HK PolyU)</li>
+<li>Shiqi Bao (Part-Time Research Assistant, Currently working at CMHK)</li>
 
 
 <br>
