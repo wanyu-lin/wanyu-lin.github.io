@@ -35,6 +35,7 @@ Wanyu’s primary research interest is in 1) AI for science. We focus on develop
 <li>Yixiang Chen (Ph.D. Candidate, Previously Undergraduate at HKUST) 
 <li>Mingxuan Ouyang (Mphil Candidate, Previously Master at HK PolyU)</li>
 <li>Zehui Lin (Research Assistant, Currently Master Student at HK PolyU)</li>
+<li>Shiqi Bao (Part-time Research Assistant, Currently working at )</li>
 
 
 <br>
